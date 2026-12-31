@@ -1,0 +1,16 @@
+# Emotional Support Water Bottle
+
+> Emotional Support Water Bottle is a free hydration tracker that behaves like an emotional support pet: a water bottle with a face and a personality that thrives as you sip. Reminders keep coming until you hit your daily goal and are written by one of six personalities. Stats and streaks, optional Apple Health and Health Connect sync. No ads, no accounts, no tracking. Free with an optional one-time tip (7 tiers, $0.99 to $49.99) that unlocks bonus water themes, face styles and saved bottles. Current version: iOS 1.2 (27 October 2026), Android 1.1.
+
+## Pages
+
+- [Home](https://eswb.veryimportant.company/): what it is, who it's for, the living bottle, reminders, the six personalities, stats, pricing, privacy, FAQ
+- [Pricing](https://eswb.veryimportant.company/pricing/): free vs. tip, the 7-tier Tip Jar, comparison with other water apps
+- [Water reminder app](https://eswb.veryimportant.company/water-reminder-app/): the category overview and how it compares
+- [Changelog](https://eswb.veryimportant.company/changelog/): dated release history, newest first
+
+## Elsewhere
+
+- [App Store listing](https://apps.apple.com/app/emotional-support-water-bottle/id6805498021): install on iPhone and iPad
+- [Google Play listing](https://play.google.com/store/apps/details?id=company.veryimportant.eswb): install on Android
+- [Privacy policy](https://veryimportant.company/privacy): the developer's privacy policy
